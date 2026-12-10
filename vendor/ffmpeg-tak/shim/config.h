@@ -1,0 +1,11 @@
+#ifndef CAPSTAN_TAK_CONFIG_H
+#define CAPSTAN_TAK_CONFIG_H
+
+#define ARCH_X86 0
+#define ARCH_X86_32 0
+#define ARCH_RISCV 0
+#define HAVE_THREADS 0
+#define CONFIG_SMALL 1
+#define CONFIG_HARDCODED_TABLES 0
+
+#endif /* CAPSTAN_TAK_CONFIG_H */

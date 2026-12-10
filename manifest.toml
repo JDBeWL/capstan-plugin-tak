@@ -1,0 +1,17 @@
+schema_version = 1
+id = "community.tak-decoder"
+name = "TAK 无损解码器"
+version = "0.1.0"
+api_version = "0.3.0"
+min_capstan_version = "0.9.2"
+kind = "extension"
+entrypoint = "plugin.wasm"
+author = "Capstan Community"
+description = "为 Capstan 提供 TAK（Tom's lossless Audio Kompressor）无损解码能力（LGPL-2.1-or-later）。"
+
+# 最小权限：不联网、不读写宿主存储、不碰凭据。
+[permissions.audio]
+decoder = true
+
+[contributions]
+decoder_formats = ["tak"]

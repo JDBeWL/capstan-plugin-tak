@@ -1,0 +1,10 @@
+[package]
+name = "capstan-plugin-tak-packer"
+version = "0.1.0"
+edition = "2024"
+license = "LGPL-2.1-or-later"
+
+[dependencies]
+sha2 = "0.10"
+wit-component = "0.263.0"
+zip = { version = "9", default-features = false, features = ["deflate"] }

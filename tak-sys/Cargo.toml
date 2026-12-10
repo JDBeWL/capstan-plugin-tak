@@ -1,0 +1,9 @@
+[package]
+name = "capstan-tak-sys"
+version = "0.1.0"
+edition = "2024"
+license = "LGPL-2.1-or-later"
+description = "Thin FFI binding to FFmpeg's LGPL TAK decoder subset (wasm32 & native)."
+
+[build-dependencies]
+cc = "1"
